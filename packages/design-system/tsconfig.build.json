@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "declarationMap": true,
+    "declaration": true,
+    "outDir": "dist"
+  },
+  "include": ["src/tokens"]
+}

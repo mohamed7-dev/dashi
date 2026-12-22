@@ -1,0 +1,115 @@
+import { brand, destructive, info, neutral, success, viz, warning } from './colors.js';
+
+export const lightTheme = {
+  background: 'oklch(0.96 0.004 231)',
+  foreground: neutral[950],
+
+  card: 'oklch(1 0 0)',
+  'card-foreground': neutral[950],
+
+  popover: 'oklch(1 0 0)',
+  'popover-foreground': neutral[950],
+
+  primary: neutral[900],
+  'primary-foreground': neutral[50],
+
+  brand: brand[500],
+  'brand-foreground': neutral[950],
+
+  secondary: 'color-mix(in oklab, var(--foreground) 7%, transparent)',
+  'secondary-foreground': neutral[900],
+
+  muted: 'color-mix(in oklab, var(--foreground) 5%, transparent)',
+  'muted-foreground': neutral[600],
+
+  accent: 'color-mix(in oklab, var(--foreground) 8%, transparent)',
+  'accent-foreground': neutral[900],
+
+  destructive: destructive[600],
+  'destructive-foreground': 'oklch(0.98 0.01 25)',
+
+  success: success[600],
+  'success-foreground': 'oklch(0.98 0.01 145)',
+
+  warning: warning[500],
+  'warning-foreground': warning[950],
+
+  info: info[600],
+  'info-foreground': 'oklch(0.98 0.01 250)',
+
+  border: 'oklch(0.86 0.004 231)',
+  input: 'oklch(0.86 0.004 231)',
+  ring: neutral[500],
+
+  'chart-1': viz[1],
+  'chart-2': viz[2],
+  'chart-3': viz[3],
+  'chart-4': viz[4],
+  'chart-5': viz[5],
+
+  sidebar: 'var(--background)',
+  'sidebar-foreground': 'oklch(0.3 0.007 231)',
+  'sidebar-primary': neutral[900],
+  'sidebar-primary-foreground': neutral[50],
+  'sidebar-accent': 'oklch(0.935 0.004 231)',
+  'sidebar-accent-foreground': neutral[900],
+  'sidebar-border': 'oklch(0.86 0.004 231)',
+  'sidebar-ring': neutral[500],
+} as const;
+
+export const darkTheme = {
+  background: neutral[950],
+  foreground: 'oklch(0.92 0.004 231)',
+
+  card: 'oklch(0.18 0.007 231)',
+  'card-foreground': 'oklch(0.92 0.004 231)',
+
+  popover: 'oklch(0.2 0.007 231)',
+  'popover-foreground': 'oklch(0.95 0.004 231)',
+
+  primary: neutral[100],
+  'primary-foreground': neutral[900],
+
+  brand: brand[500],
+  'brand-foreground': neutral[950],
+
+  secondary: 'color-mix(in oklab, var(--foreground) 7%, transparent)',
+  'secondary-foreground': 'oklch(0.95 0.004 231)',
+
+  muted: 'color-mix(in oklab, var(--foreground) 4%, transparent)',
+  'muted-foreground': 'oklch(0.65 0.005 231)',
+
+  accent: 'color-mix(in oklab, var(--foreground) 9%, transparent)',
+  'accent-foreground': 'oklch(0.95 0.004 231)',
+
+  destructive: destructive[500],
+  'destructive-foreground': 'oklch(0.98 0.01 25)',
+
+  success: success[600],
+  'success-foreground': 'oklch(0.98 0.01 145)',
+
+  warning: warning[500],
+  'warning-foreground': warning[950],
+
+  info: info[600],
+  'info-foreground': 'oklch(0.98 0.01 250)',
+
+  border: 'color-mix(in oklab, var(--foreground) 17%, transparent)',
+  input: 'color-mix(in oklab, var(--foreground) 17%, transparent)',
+  ring: neutral[500],
+
+  'chart-1': viz[1],
+  'chart-2': viz[2],
+  'chart-3': viz[3],
+  'chart-4': viz[4],
+  'chart-5': viz[5],
+
+  sidebar: 'var(--background)',
+  'sidebar-foreground': 'oklch(0.85 0.004 231)',
+  'sidebar-primary': neutral[100],
+  'sidebar-primary-foreground': neutral[900],
+  'sidebar-accent': 'oklch(0.18 0.007 231)',
+  'sidebar-accent-foreground': 'oklch(0.95 0.004 231)',
+  'sidebar-border': neutral[800],
+  'sidebar-ring': neutral[500],
+} as const;
