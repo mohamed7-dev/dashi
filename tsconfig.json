@@ -1,0 +1,16 @@
+{
+	"compilerOptions": {
+		"module": "nodenext",
+		"moduleResolution": "NodeNext",
+		"allowSyntheticDefaultImports": true,
+		"esModuleInterop": true,
+		"target": "es2017",
+		"strict": true,
+		"lib": ["es2019"],
+		"skipLibCheck": true,
+		"noLib": false,
+		"newLine": "lf",
+		"sourceMap": false,
+		"strictPropertyInitialization": false
+	}
+}
